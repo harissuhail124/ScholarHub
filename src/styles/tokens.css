@@ -1,0 +1,22 @@
+:root {
+  --bg: #faf6ee;
+  --surface: #fffdf8;
+  --ink: #1d2b24;
+  --muted: #5d6b63;
+  --line: #e5ddcb;
+
+  --brand: #1f5f4a;
+  --brand-dark: #164636;
+  --accent: #e8a21a;
+
+  --open: #2f8f5b;
+  --soon: #d98a0b;
+  --expired: #b3402f;
+
+  --radius: 12px;
+  --shadow: 0 2px 10px rgba(29, 43, 36, 0.08);
+  --max-width: 1100px;
+
+  --font-head: "Fraunces", Georgia, serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
