@@ -1,0 +1,12 @@
+.countdown {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.countdown.open { background: var(--open); }
+.countdown.soon { background: var(--soon); }
+.countdown.expired { background: var(--expired); }
