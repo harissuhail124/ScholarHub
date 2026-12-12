@@ -1,12 +1,17 @@
+/* Tinted badges with dark text: readable contrast, and the status is
+   spelled out in words so colour is never the only signal. */
 .countdown {
   display: inline-block;
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
+  border: 1px solid transparent;
   font-size: 0.85rem;
-  font-weight: 700;
-  color: #fff;
+  white-space: nowrap;
 }
 
-.countdown.open { background: var(--open); }
-.countdown.soon { background: var(--soon); }
-.countdown.expired { background: var(--expired); }
+.countdown-label { font-weight: 700; }
+.countdown-detail { font-weight: 500; }
+
+.countdown.open    { background: #e3f3ea; color: #1b5e3b; border-color: #b7dfc7; }
+.countdown.soon    { background: #fdefcf; color: #7a4a00; border-color: #f0d391; }
+.countdown.expired { background: #f8e1dd; color: #8f2f21; border-color: #ebb5ac; }
