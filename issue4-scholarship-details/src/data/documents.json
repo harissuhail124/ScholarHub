@@ -1,0 +1,11 @@
+[
+  { "id": "transcript",     "label": "Latest transcript / result card",   "weight": 3 },
+  { "id": "passport",       "label": "Passport copy",                     "weight": 2 },
+  { "id": "cnic",           "label": "CNIC / B-Form copy",                "weight": 2 },
+  { "id": "recommendation", "label": "Recommendation letter",             "weight": 3 },
+  { "id": "sop",            "label": "Statement of purpose",              "weight": 3 },
+  { "id": "cv",             "label": "CV / resume",                       "weight": 2 },
+  { "id": "language",       "label": "English language certificate",      "weight": 2 },
+  { "id": "income",         "label": "Income / financial need proof",     "weight": 2 },
+  { "id": "photo",          "label": "Passport-size photo",               "weight": 1 }
+]

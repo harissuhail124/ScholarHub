@@ -1,0 +1,209 @@
+{
+  "sch-001": {
+    "summary": "A Hungarian government scholarship for bachelor's study at partner universities in Hungary. Tuition is free and students receive a monthly stipend.",
+    "eligibility": [
+      "Pakistani citizen applying for a bachelor's programme",
+      "Completed secondary school with strong results",
+      "Applicants from Pakistan usually also have to follow the HEC nomination process, so read the official call carefully"
+    ],
+    "benefits": [
+      "Free tuition at the Hungarian university",
+      "Monthly stipend of about HUF 43,700 (roughly EUR 110)",
+      "Accommodation support or a dormitory place",
+      "Health insurance coverage"
+    ],
+    "documents": ["passport", "transcript", "sop", "language", "photo"],
+    "howToApply": [
+      "Read the current call on the official Stipendium Hungaricum site",
+      "Choose the programmes and universities you are applying to",
+      "Create an account and fill in the online application",
+      "Upload your documents and submit before 15 January 2027",
+      "Complete the HEC steps required for Pakistani applicants"
+    ]
+  },
+  "sch-002": {
+    "summary": "A Hungarian government scholarship for master's study at partner universities in Hungary. Tuition is free and students receive a monthly stipend.",
+    "eligibility": [
+      "Pakistani citizen applying for a master's programme",
+      "A completed bachelor's degree (or expected before the programme starts)",
+      "Applicants from Pakistan usually also have to follow the HEC nomination process, so read the official call carefully"
+    ],
+    "benefits": [
+      "Free tuition at the Hungarian university",
+      "Monthly stipend of about HUF 43,700 (roughly EUR 110)",
+      "Accommodation support or a dormitory place",
+      "Health insurance coverage"
+    ],
+    "documents": ["passport", "transcript", "cv", "sop", "recommendation", "language", "photo"],
+    "howToApply": [
+      "Read the current call on the official Stipendium Hungaricum site",
+      "Choose the programmes and universities you are applying to",
+      "Create an account and fill in the online application",
+      "Upload your documents and submit before 15 January 2027",
+      "Complete the HEC steps required for Pakistani applicants"
+    ]
+  },
+  "sch-003": {
+    "summary": "A fully funded Chinese government scholarship for bachelor's study. Pakistani candidates apply through the HEC portal as well as the Chinese side.",
+    "eligibility": [
+      "Pakistani citizen in good health",
+      "Completed secondary school with good grades",
+      "Age limits and language requirements depend on the programme, so check the official guide"
+    ],
+    "benefits": [
+      "Tuition waiver",
+      "Accommodation or an accommodation allowance",
+      "Monthly stipend of RMB 2,500 for bachelor's students",
+      "Medical insurance"
+    ],
+    "documents": ["passport", "transcript", "sop", "language", "photo"],
+    "howToApply": [
+      "Read the current announcement on the HEC website",
+      "Register on the HEC portal and submit your application before 5 January 2027 (4:00 PM Pakistan time)",
+      "Apply on the Chinese scholarship system and to your chosen universities",
+      "Keep your documents ready for verification"
+    ]
+  },
+  "sch-004": {
+    "summary": "A fully funded Chinese government scholarship for master's study. Pakistani candidates apply through the HEC portal as well as the Chinese side.",
+    "eligibility": [
+      "Pakistani citizen in good health",
+      "A bachelor's degree with good grades",
+      "Age limits and language requirements depend on the programme, so check the official guide"
+    ],
+    "benefits": [
+      "Tuition waiver",
+      "Accommodation or an accommodation allowance",
+      "Monthly stipend of RMB 3,000 for master's students",
+      "Medical insurance"
+    ],
+    "documents": ["passport", "transcript", "cv", "sop", "recommendation", "language", "photo"],
+    "howToApply": [
+      "Read the current announcement on the HEC website",
+      "Register on the HEC portal and submit your application before 5 January 2027 (4:00 PM Pakistan time)",
+      "Apply on the Chinese scholarship system and to your chosen universities",
+      "Keep your documents ready for verification"
+    ]
+  },
+  "sch-005": {
+    "summary": "The Turkish government's fully funded scholarship for bachelor's study. Students receive tuition, housing, a stipend and more.",
+    "eligibility": [
+      "Open to international students, including Pakistanis",
+      "Completed high school with strong academic results",
+      "Age limit and grade requirements apply, so check the official call"
+    ],
+    "benefits": [
+      "Tuition fully covered",
+      "Accommodation",
+      "Monthly stipend of 6,500 TL for undergraduates",
+      "Health insurance, a return flight and a Turkish language course"
+    ],
+    "documents": ["passport", "transcript", "photo", "sop"],
+    "howToApply": [
+      "Wait for the official call (expected 10 January to 20 February 2027, based on previous years)",
+      "Create an account on the Türkiye Burslari application portal",
+      "Fill in the form, choose your programmes and upload your documents",
+      "Submit before the deadline and track your application online"
+    ]
+  },
+  "sch-006": {
+    "summary": "The Turkish government's fully funded scholarship for master's study. Students receive tuition, housing, a stipend and more.",
+    "eligibility": [
+      "Open to international students, including Pakistanis",
+      "A bachelor's degree with strong academic results",
+      "Age limit and grade requirements apply, so check the official call"
+    ],
+    "benefits": [
+      "Tuition fully covered",
+      "Accommodation",
+      "Monthly stipend of 9,500 TL for master's students",
+      "Health insurance, a return flight and a Turkish language course"
+    ],
+    "documents": ["passport", "transcript", "cv", "sop", "recommendation", "photo"],
+    "howToApply": [
+      "Wait for the official call (expected 10 January to 20 February 2027, based on previous years)",
+      "Create an account on the Türkiye Burslari application portal",
+      "Fill in the form, choose your programmes and upload your documents",
+      "Submit before the deadline and track your application online"
+    ]
+  },
+  "sch-007": {
+    "summary": "A prestigious full-cost scholarship for international students taking a postgraduate degree at the University of Cambridge.",
+    "eligibility": [
+      "Citizen of any country outside the United Kingdom",
+      "Applying to start a full-time postgraduate course at Cambridge",
+      "Outstanding academic record and leadership potential"
+    ],
+    "benefits": [
+      "Full University and College fees",
+      "Maintenance allowance of GBP 23,152 for 12 months (2026-27 rate)",
+      "Additional allowances are listed on the official page"
+    ],
+    "documents": ["passport", "transcript", "cv", "sop", "recommendation"],
+    "howToApply": [
+      "Apply for your course through the University of Cambridge application portal",
+      "Tick the box to be considered for the Gates Cambridge Scholarship",
+      "Submit by the deadline for your course (6 January 2027 for the later round)",
+      "Have your referees upload their letters before the deadline"
+    ]
+  },
+  "sch-008": {
+    "summary": "A French government scholarship for master's and PhD students. Applications are submitted by French universities, not by students directly.",
+    "eligibility": [
+      "International student applying to a French master's or PhD programme",
+      "You must be nominated by a French institution that accepted you",
+      "The institution's deadline is earlier than the Campus France date shown on the card, so ask your university"
+    ],
+    "benefits": [
+      "Monthly allowance of EUR 1,200 for master's students",
+      "Also includes international travel, health cover and cultural activities (see the official page)",
+      "Tuition is not covered"
+    ],
+    "documents": ["passport", "transcript", "cv", "sop", "language"],
+    "howToApply": [
+      "Apply to a French university for a master's or PhD programme",
+      "Ask the university's international office whether it nominates for Eiffel",
+      "Provide the documents the institution requests before its internal deadline",
+      "The institution submits the nominations to Campus France by 6 January 2027"
+    ]
+  },
+  "sch-009": {
+    "summary": "A fully funded fellowship at KAUST in Saudi Arabia for students starting an MS or PhD programme.",
+    "eligibility": [
+      "Bachelor's degree with a strong academic record",
+      "Open to international applicants, including Pakistanis",
+      "English proficiency is required; test scores depend on the programme"
+    ],
+    "benefits": [
+      "Tuition covered",
+      "Yearly stipend of about USD 20,000 for MS students",
+      "Housing and medical coverage (confirm the details on the official page)"
+    ],
+    "documents": ["passport", "transcript", "cv", "sop", "recommendation", "language"],
+    "howToApply": [
+      "Check the programme and admission requirements on the KAUST admissions site",
+      "Create an application account and fill in the form",
+      "Upload your transcript, CV, statement of purpose and English test score",
+      "Ask referees to submit their letters, then submit before 3 January 2027"
+    ]
+  },
+  "sch-010": {
+    "summary": "LUMS's outreach scholarship for talented undergraduate applicants from across Pakistan who need financial support.",
+    "eligibility": [
+      "At least 80% marks in Matric, or equivalent grades in O Levels",
+      "Demonstrated financial need",
+      "Applying to an undergraduate programme at LUMS"
+    ],
+    "benefits": [
+      "Tuition support (first-year tuition is about Rs 1.5 million)",
+      "Amounts and extra support vary depending on the donor"
+    ],
+    "documents": ["transcript", "cnic", "income", "photo"],
+    "howToApply": [
+      "Create an account on the NOP website",
+      "Fill in the online application and upload your documents by 23 February 2027",
+      "Submit the financial aid application by 24 March 2027",
+      "Prepare for the admission test and interview if shortlisted"
+    ]
+  }
+}
