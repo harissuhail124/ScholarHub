@@ -1,5 +1,6 @@
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import ProtectedRoute from "./components/ProtectedRoute";
 import Home from "./pages/Home";
 import Details from "./pages/Details";
 import Eligibility from "./pages/Eligibility";
@@ -17,7 +18,14 @@ export default function App() {
           <Route path="/scholarship/:id" element={<Details />} />
           <Route path="/eligibility" element={<Eligibility />} />
           <Route path="/calendar" element={<Calendar />} />
-          <Route path="/dashboard" element={<Dashboard />} />
+          <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute message="Log in to see your dashboard">
+                <Dashboard />
+              </ProtectedRoute>
+            }
+          />
           <Route path="/login" element={<Auth />} />
         </Routes>
       </main>

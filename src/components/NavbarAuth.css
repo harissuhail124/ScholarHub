@@ -1,0 +1,14 @@
+.nav-user {
+  font-weight: 500;
+  color: var(--brand);
+}
+
+.btn.ghost {
+  background: transparent;
+  color: var(--brand);
+  border: 1px solid var(--brand);
+}
+
+.btn.ghost:hover {
+  background: #e3efe9;
+}
