@@ -1,0 +1,138 @@
+From 7acbf71ccb6db24954d70bcb85ea42bb4218a18b Mon Sep 17 00:00:00 2001
+From: ScholarHub dev <dev@example.com>
+Date: Sat, 12 Dec 2026 12:02:29 +0000
+Subject: [PATCH] feat: add status labels to deadline countdown (#7)
+
+- Show explicit Open / Closing soon / Closed label with day count
+- Closed deadlines say how long ago they ended
+- Tinted badges with dark text for readable contrast
+- Share CLOSING_SOON_DAYS between countdown and dashboard
+- Show full deadline date on hover
+---
+ src/components/Countdown.css | 15 ++++++++++-----
+ src/components/Countdown.jsx | 18 ++++++++++--------
+ src/pages/Dashboard.jsx      |  4 ++--
+ src/utils/dates.js           | 23 ++++++++++++++++++++++-
+ 4 files changed, 44 insertions(+), 16 deletions(-)
+
+diff --git a/src/components/Countdown.css b/src/components/Countdown.css
+index d038208..6e4c7d8 100644
+--- a/src/components/Countdown.css
++++ b/src/components/Countdown.css
+@@ -1,12 +1,17 @@
++/* Tinted badges with dark text: readable contrast, and the status is
++   spelled out in words so colour is never the only signal. */
+ .countdown {
+   display: inline-block;
+   padding: 0.2rem 0.65rem;
+   border-radius: 999px;
++  border: 1px solid transparent;
+   font-size: 0.85rem;
+-  font-weight: 700;
+-  color: #fff;
++  white-space: nowrap;
+ }
+ 
+-.countdown.open { background: var(--open); }
+-.countdown.soon { background: var(--soon); }
+-.countdown.expired { background: var(--expired); }
++.countdown-label { font-weight: 700; }
++.countdown-detail { font-weight: 500; }
++
++.countdown.open    { background: #e3f3ea; color: #1b5e3b; border-color: #b7dfc7; }
++.countdown.soon    { background: #fdefcf; color: #7a4a00; border-color: #f0d391; }
++.countdown.expired { background: #f8e1dd; color: #8f2f21; border-color: #ebb5ac; }
+diff --git a/src/components/Countdown.jsx b/src/components/Countdown.jsx
+index b118a22..901fa24 100644
+--- a/src/components/Countdown.jsx
++++ b/src/components/Countdown.jsx
+@@ -1,15 +1,17 @@
+-import { daysLeft, deadlineStatus } from "../utils/dates";
++import { daysLeft, deadlineStatus, countdownText, formatDate } from "../utils/dates";
+ import "./Countdown.css";
+ 
+ export default function Countdown({ deadline }) {
++  if (!deadline) return null;
++
+   const days = daysLeft(deadline);
+   const status = deadlineStatus(days);
++  const { label, detail } = countdownText(days);
+ 
+-  let text;
+-  if (status === "expired") text = "Closed";
+-  else if (days === 0) text = "Last day today";
+-  else if (status === "soon") text = `Closing soon · ${days} day${days === 1 ? "" : "s"} left`;
+-  else text = `${days} days left`;
+-
+-  return <span className={`countdown ${status}`}>{text}</span>;
++  return (
++    <span className={`countdown ${status}`} title={`Deadline: ${formatDate(deadline)}`}>
++      <span className="countdown-label">{label}</span>
++      <span className="countdown-detail"> · {detail}</span>
++    </span>
++  );
+ }
+diff --git a/src/pages/Dashboard.jsx b/src/pages/Dashboard.jsx
+index d696691..c61b319 100644
+--- a/src/pages/Dashboard.jsx
++++ b/src/pages/Dashboard.jsx
+@@ -6,7 +6,7 @@ import StatusSelect from "../components/StatusSelect";
+ import useUserData from "../context/useUserData";
+ import useLocalStorage from "../hooks/useLocalStorage";
+ import { readiness } from "../utils/readiness";
+-import { daysLeft, formatDate } from "../utils/dates";
++import { daysLeft, formatDate, CLOSING_SOON_DAYS } from "../utils/dates";
+ import { STATUSES } from "../utils/status";
+ import "./Dashboard.css";
+ 
+@@ -23,7 +23,7 @@ export default function Dashboard() {
+     .filter((s) => daysLeft(s.deadline) >= 0)
+     .sort((a, b) => daysLeft(a.deadline) - daysLeft(b.deadline));
+ 
+-  const closingSoon = upcoming.filter((s) => daysLeft(s.deadline) <= 14).length;
++  const closingSoon = upcoming.filter((s) => daysLeft(s.deadline) <= CLOSING_SOON_DAYS).length;
+   const submitted = items.filter((s) => getStatus(s.id) === "submitted").length;
+ 
+   if (items.length === 0) {
+diff --git a/src/utils/dates.js b/src/utils/dates.js
+index db3c9ed..585198a 100644
+--- a/src/utils/dates.js
++++ b/src/utils/dates.js
+@@ -7,12 +7,33 @@ export function daysLeft(deadline) {
+   return Math.round((end - today) / 86400000);
+ }
+ 
++// A deadline this many days away (or fewer) counts as "closing soon"
++export const CLOSING_SOON_DAYS = 14;
++
+ export function deadlineStatus(days) {
+   if (days < 0) return "expired";
+-  if (days <= 14) return "soon";
++  if (days <= CLOSING_SOON_DAYS) return "soon";
+   return "open";
+ }
+ 
++const plural = (n, word) => `${n} ${word}${n === 1 ? "" : "s"}`;
++
++// Label + detail shown in the countdown badge, e.g.
++// { label: "Closing soon", detail: "3 days left" }
++export function countdownText(days) {
++  const status = deadlineStatus(days);
++  if (status === "expired") {
++    const ago = -days;
++    return {
++      label: "Closed",
++      detail: ago === 1 ? "yesterday" : `${plural(ago, "day")} ago`,
++    };
++  }
++  if (days === 0) return { label: "Closing soon", detail: "last day today" };
++  if (status === "soon") return { label: "Closing soon", detail: `${plural(days, "day")} left` };
++  return { label: "Open", detail: `${plural(days, "day")} left` };
++}
++
+ export function formatDate(deadline) {
+   const [y, m, d] = deadline.split("-").map(Number);
+   return new Date(y, m - 1, d).toLocaleDateString("en-GB", {
+-- 
+2.43.0
+

@@ -1,0 +1,271 @@
+.cal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.cal-nav {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.cal-nav h2 {
+  min-width: 11rem;
+  margin: 0;
+  text-align: center;
+  font-size: 1.4rem;
+}
+
+.cal-nav button {
+  padding: 0.4rem 0.8rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.cal-nav button:hover {
+  border-color: var(--brand);
+}
+
+.cal-nav .today-btn {
+  color: var(--brand);
+  font-weight: 500;
+}
+
+.saved-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.saved-toggle input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--brand);
+}
+
+.cal-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+
+.cal-weekday {
+  padding: 0.4rem 0;
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cal-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-height: 104px;
+  padding: 0.4rem;
+  font: inherit;
+  text-align: left;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.cal-cell.blank {
+  background: transparent;
+  border-color: transparent;
+}
+
+button.cal-cell {
+  cursor: pointer;
+}
+
+button.cal-cell:hover {
+  border-color: var(--brand);
+}
+
+.cal-cell.today {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+
+.cal-cell.selected {
+  background: #e3efe9;
+  border-color: var(--brand);
+}
+
+.cal-day {
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.cal-cell.today .cal-day {
+  color: var(--brand);
+}
+
+.chips {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.chip {
+  display: block;
+  padding: 1px 6px;
+  font-size: 0.72rem;
+  font-weight: 500;
+  color: #fff;
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.chip.open { background: var(--open); }
+.chip.soon { background: var(--soon); }
+.chip.expired { background: var(--expired); }
+
+.more {
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.dots {
+  display: none;
+  flex-wrap: wrap;
+  gap: 3px;
+}
+
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.dot.open { background: var(--open); }
+.dot.soon { background: var(--soon); }
+.dot.expired { background: var(--expired); }
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+  margin: 1rem 0 2rem;
+  padding: 0;
+  list-style: none;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.cal-list-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.cal-list h2,
+.cal-export h2 {
+  font-size: 1.3rem;
+}
+
+.link-btn {
+  font: inherit;
+  color: var(--brand);
+  background: none;
+  border: 0;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.muted {
+  margin: 0;
+  color: var(--muted);
+}
+
+.event-list {
+  list-style: none;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  display: grid;
+  gap: 0.6rem;
+}
+
+.event-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 1rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.event-list a {
+  font-weight: 700;
+}
+
+.cal-export {
+  margin-top: 2rem;
+  padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.cal-export .muted {
+  margin-bottom: 1rem;
+}
+
+.cal-export .btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 700px) {
+  .cal-cell {
+    min-height: 56px;
+    align-items: center;
+    padding: 0.3rem 0.1rem;
+  }
+
+  .chips {
+    display: none;
+  }
+
+  .dots {
+    display: flex;
+    justify-content: center;
+  }
+
+  .cal-nav h2 {
+    min-width: 0;
+    font-size: 1.15rem;
+  }
+
+  .event-list li {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
