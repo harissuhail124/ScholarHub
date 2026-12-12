@@ -1,0 +1,54 @@
+.elig-layout {
+  display: grid;
+  grid-template-columns: 340px 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+.elig-layout .elig-form {
+  position: sticky;
+  top: 84px;
+}
+
+.summary-line {
+  font-size: 1.1rem;
+  margin: 0 0 0.25rem;
+}
+
+.disclaimer {
+  margin: 0 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.elig-results h2 {
+  font-size: 1.3rem;
+  margin: 1.5rem 0 0.75rem;
+}
+
+.result-list {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.not-eligible {
+  margin-top: 1.5rem;
+}
+
+.not-eligible summary {
+  cursor: pointer;
+  font-family: var(--font-head);
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+}
+
+@media (max-width: 800px) {
+  .elig-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .elig-layout .elig-form {
+    position: static;
+  }
+}

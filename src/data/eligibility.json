@@ -1,0 +1,51 @@
+{
+  "sch-001": {
+    "rules": [],
+    "note": "No fixed minimum grade is published here. Pakistani applicants also follow the HEC nomination process."
+  },
+  "sch-002": {
+    "rules": [],
+    "note": "No fixed minimum grade is published here. Pakistani applicants also follow the HEC nomination process."
+  },
+  "sch-003": {
+    "rules": [{ "type": "maxAge", "value": 25 }],
+    "note": "Bachelor's applicants are usually required to be under 25. Check the current HEC announcement."
+  },
+  "sch-004": {
+    "rules": [{ "type": "maxAge", "value": 35 }],
+    "note": "Master's applicants are usually required to be under 35. Check the current HEC announcement."
+  },
+  "sch-005": {
+    "rules": [
+      { "type": "maxAge", "value": 21 },
+      { "type": "minPercent", "value": 90 }
+    ],
+    "note": "Bachelor's applicants are usually under 21 with a high-school result of 90% or higher."
+  },
+  "sch-006": {
+    "rules": [
+      { "type": "maxAge", "value": 30 },
+      { "type": "minPercent", "value": 75 }
+    ],
+    "note": "Master's applicants are usually under 30 with a bachelor's result of 75% or higher."
+  },
+  "sch-007": {
+    "rules": [],
+    "note": "Very competitive. There is no simple grade cut-off, so strong results and leadership matter."
+  },
+  "sch-008": {
+    "rules": [{ "type": "maxAge", "value": 30 }],
+    "note": "Master's candidates are usually under 30. You must also be nominated by a French institution."
+  },
+  "sch-009": {
+    "rules": [],
+    "note": "No simple grade cut-off. A strong academic record and English proficiency are expected."
+  },
+  "sch-010": {
+    "rules": [
+      { "type": "minPercent", "value": 80 },
+      { "type": "needsSupport" }
+    ],
+    "note": "Requires at least 80% in Matric (or equivalent) and demonstrated financial need."
+  }
+}
