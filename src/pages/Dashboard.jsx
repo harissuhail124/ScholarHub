@@ -6,7 +6,7 @@ import StatusSelect from "../components/StatusSelect";
 import useUserData from "../context/useUserData";
 import useLocalStorage from "../hooks/useLocalStorage";
 import { readiness } from "../utils/readiness";
-import { daysLeft, formatDate } from "../utils/dates";
+import { daysLeft, formatDate, CLOSING_SOON_DAYS } from "../utils/dates";
 import { STATUSES } from "../utils/status";
 import "./Dashboard.css";
 
@@ -23,7 +23,7 @@ export default function Dashboard() {
     .filter((s) => daysLeft(s.deadline) >= 0)
     .sort((a, b) => daysLeft(a.deadline) - daysLeft(b.deadline));
 
-  const closingSoon = upcoming.filter((s) => daysLeft(s.deadline) <= 14).length;
+  const closingSoon = upcoming.filter((s) => daysLeft(s.deadline) <= CLOSING_SOON_DAYS).length;
   const submitted = items.filter((s) => getStatus(s.id) === "submitted").length;
 
   if (items.length === 0) {

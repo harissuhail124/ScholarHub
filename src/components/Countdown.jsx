@@ -1,15 +1,17 @@
-import { daysLeft, deadlineStatus } from "../utils/dates";
+import { daysLeft, deadlineStatus, countdownText, formatDate } from "../utils/dates";
 import "./Countdown.css";
 
 export default function Countdown({ deadline }) {
+  if (!deadline) return null;
+
   const days = daysLeft(deadline);
   const status = deadlineStatus(days);
+  const { label, detail } = countdownText(days);
 
-  let text;
-  if (status === "expired") text = "Closed";
-  else if (days === 0) text = "Last day today";
-  else if (status === "soon") text = `Closing soon · ${days} day${days === 1 ? "" : "s"} left`;
-  else text = `${days} days left`;
-
-  return <span className={`countdown ${status}`}>{text}</span>;
+  return (
+    <span className={`countdown ${status}`} title={`Deadline: ${formatDate(deadline)}`}>
+      <span className="countdown-label">{label}</span>
+      <span className="countdown-detail"> · {detail}</span>
+    </span>
+  );
 }
