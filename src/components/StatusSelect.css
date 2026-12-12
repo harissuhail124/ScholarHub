@@ -1,0 +1,31 @@
+.status-select {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.status-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.status-select select {
+  padding: 0.5rem 0.7rem;
+  font: inherit;
+  color: var(--ink);
+  background: var(--bg);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.status-select select:focus {
+  outline: 2px solid var(--brand);
+  outline-offset: 1px;
+}
+
+.status-select select.status-in-progress { border-color: var(--soon); }
+.status-select select.status-submitted { border-color: var(--brand); }
+.status-select select.status-result-received { border-color: var(--open); }

@@ -1,3 +1,4 @@
+import SaveButton from "./SaveButton";
 import { Link } from "react-router-dom";
 import Countdown from "./Countdown";
 import { formatDate } from "../utils/dates";
@@ -29,7 +30,10 @@ export default function ScholarshipCard({ s }) {
         </div>
       </dl>
 
-      <Link to={`/scholarship/${s.id}`} className="btn">View details</Link>
+      <div className="card-actions">
+  <Link to={`/scholarship/${s.id}`} className="btn">View details</Link>
+  <SaveButton id={s.id} />
+</div>
     </article>
   );
 }

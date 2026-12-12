@@ -1,3 +1,5 @@
+import SaveButton from "../components/SaveButton";
+import StatusSelect from "../components/StatusSelect";
 import { Link, useParams } from "react-router-dom";
 import scholarships from "../data/scholarships.json";
 import details from "../data/details.json";
@@ -40,6 +42,10 @@ export default function Details() {
         <h1>{s.name}</h1>
         <p className="provider">{s.provider} · {s.country}</p>
         <p className="summary">{d.summary}</p>
+        <div className="details-actions">
+  <SaveButton id={s.id} />
+  <StatusSelect id={s.id} />
+</div>
       </header>
 
       <dl className="key-facts">
