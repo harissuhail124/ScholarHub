@@ -2,10 +2,12 @@ import { UserDataContext } from "./UserDataContext";
 import useLocalStorage from "../hooks/useLocalStorage";
 
 // One shared copy of the saved list and statuses for the whole app.
-// (If every card kept its own copy, saving one would overwrite another.)
-export default function UserDataProvider({ children }) {
-  const [saved, setSaved] = useLocalStorage("sh_saved", []);
-  const [statusMap, setStatusMap] = useLocalStorage("sh_status", {});
+// Each account gets its own storage keys, so two students on one browser
+// never see each other's saved scholarships.
+export default function UserDataProvider({ userId, children }) {
+  const owner = userId ?? "guest";
+  const [saved, setSaved] = useLocalStorage(`sh_saved:${owner}`, []);
+  const [statusMap, setStatusMap] = useLocalStorage(`sh_status:${owner}`, {});
 
   const isSaved = (id) => saved.includes(id);
 
