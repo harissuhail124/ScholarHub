@@ -1,6 +1,5 @@
-import { createContext, useContext, useEffect, useState } from "react";
-
-const ThemeContext = createContext({ theme: "light", toggleTheme: () => {} });
+import { useEffect, useState } from "react";
+import { ThemeContext } from "./ThemeContext";
 
 function initialTheme() {
   try {
@@ -32,8 +31,4 @@ export function ThemeProvider({ children }) {
       {children}
     </ThemeContext.Provider>
   );
-}
-
-export function useTheme() {
-  return useContext(ThemeContext);
 }

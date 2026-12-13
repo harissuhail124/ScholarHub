@@ -1,136 +1,186 @@
 .back {
-  display: inline-block;
-  margin-bottom: 1rem;
-  color: var(--brand);
-  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--brand-ink);
   text-decoration: none;
+  font-weight: 600;
+  margin-bottom: 1.25rem;
 }
 
 .back:hover {
   text-decoration: underline;
 }
 
-.details-head h1 {
-  font-size: clamp(1.7rem, 4vw, 2.4rem);
-  margin-top: 0.75rem;
+.details-head {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+  margin-bottom: 1.25rem;
 }
 
 .details-meta {
   display: flex;
-  align-items: center;
-  gap: 0.6rem;
   flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+  margin-bottom: 0.85rem;
 }
 
-.details .provider {
-  color: var(--muted);
-  margin: 0 0 0.75rem;
+.details-head h1 {
+  font-size: clamp(1.6rem, 3vw, 2.2rem);
+  margin-bottom: 0.35rem;
 }
 
 .summary {
-  max-width: 70ch;
-  font-size: 1.05rem;
+  margin: 0.85rem 0 1.25rem;
+  color: var(--ink-soft);
+  max-width: 72ch;
+}
+
+.details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
 }
 
 .key-facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
-  gap: 1rem;
-  margin: 1.5rem 0 2rem;
-  padding: 1.25rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 0.85rem;
+  margin: 0 0 1.5rem;
+}
+
+.key-facts div {
   background: var(--surface);
   border: 1px solid var(--line);
   border-radius: var(--radius);
+  padding: 0.95rem 1.1rem;
+  box-shadow: var(--shadow-sm);
 }
 
 .key-facts dt {
-  font-size: 0.75rem;
-  color: var(--muted);
+  font-size: 0.74rem;
   text-transform: uppercase;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  font-weight: 700;
 }
 
 .key-facts dd {
-  margin: 0;
+  margin: 0.25rem 0 0;
   font-weight: 700;
-  font-size: 1.1rem;
-  text-transform: capitalize;
+  font-size: 1rem;
 }
 
 .key-facts small {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.8rem;
   color: var(--muted);
 }
 
 .details-grid {
   display: grid;
-  grid-template-columns: 1.4fr 1fr;
-  gap: 2rem;
+  grid-template-columns: 1.55fr 1fr;
+  gap: 1.5rem;
   align-items: start;
 }
 
-.details-grid h2 {
-  font-size: 1.3rem;
-  margin: 1.5rem 0 0.5rem;
+.details-body {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
 }
 
-.details-grid section > h2:first-child {
-  margin-top: 0;
+.info-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.35rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.info-card h2 {
+  font-size: 1.2rem;
+  margin-bottom: 0.75rem;
 }
 
 .bullets,
-.steps {
+.details .steps {
   margin: 0;
   padding-left: 1.2rem;
-  display: grid;
-  gap: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  color: var(--ink-soft);
 }
 
 .docs-card {
   position: sticky;
   top: 84px;
-  padding: 1.25rem;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-radius: var(--radius);
+  border-radius: var(--radius-lg);
+  padding: 1.4rem;
   box-shadow: var(--shadow);
 }
 
 .docs-card h2 {
-  margin-top: 0;
+  font-size: 1.2rem;
+  margin-bottom: 0.35rem;
 }
 
 .docs-note {
   margin: 0 0 1rem;
-  font-size: 0.85rem;
+  font-size: 0.88rem;
   color: var(--muted);
+}
+
+.readiness {
+  margin-bottom: 1rem;
 }
 
 .readiness-label {
   display: flex;
   justify-content: space-between;
-  margin-bottom: 0.3rem;
+  font-size: 0.88rem;
+  margin-bottom: 0.35rem;
 }
 
 .bar {
-  height: 10px;
-  background: var(--line);
+  height: 9px;
   border-radius: 999px;
+  background: var(--bg-elevated);
   overflow: hidden;
 }
 
 .bar-fill {
   height: 100%;
-  background: var(--brand);
-  transition: width 0.3s ease;
+  background: linear-gradient(90deg, var(--brand), var(--open));
+  border-radius: 999px;
+  transition: width 0.25s var(--ease);
 }
 
 .official {
-  display: block;
-  margin-top: 1.25rem;
-  text-align: center;
+  width: 100%;
+  margin-top: 1.15rem;
 }
 
-@media (max-width: 800px) {
+.related-band {
+  margin-top: 2.75rem;
+  padding-top: 2rem;
+  border-top: 1px solid var(--line);
+}
+
+.related-band h2 {
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 860px) {
   .details-grid {
     grid-template-columns: 1fr;
   }

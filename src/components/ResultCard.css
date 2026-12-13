@@ -1,75 +1,71 @@
 .result {
-  padding: 1.1rem 1.25rem;
   background: var(--surface);
   border: 1px solid var(--line);
-  border-left: 5px solid var(--line);
+  border-left: 4px solid var(--open);
   border-radius: var(--radius);
+  padding: 1.1rem 1.25rem;
+  box-shadow: var(--shadow-sm);
 }
 
-.result.eligible { border-left-color: var(--open); }
-.result.almost { border-left-color: var(--soon); }
-.result.not-eligible { border-left-color: var(--expired); }
+.result.almost {
+  border-left-color: var(--soon);
+}
+
+.result.not-eligible {
+  border-left-color: var(--line-strong);
+  opacity: 0.88;
+}
 
 .result-top {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
   gap: 0.75rem;
+  flex-wrap: wrap;
 }
 
 .result h3 {
-  font-size: 1.1rem;
-  margin: 0;
-}
-
-.result .provider {
-  margin: 0.15rem 0 0;
-  color: var(--muted);
-  font-size: 0.9rem;
+  font-size: 1.08rem;
+  margin-bottom: 0.15rem;
 }
 
 .checks {
   list-style: none;
-  margin: 0.8rem 0 0;
+  margin: 0.75rem 0;
   padding: 0;
-  display: grid;
+  display: flex;
+  flex-direction: column;
   gap: 0.3rem;
+  font-size: 0.9rem;
 }
 
 .checks li {
   display: flex;
-  gap: 0.5rem;
-  align-items: baseline;
+  align-items: center;
+  gap: 0.45rem;
 }
 
 .checks .icon {
-  font-weight: 700;
-  width: 1.2rem;
-  text-align: center;
+  font-weight: 800;
 }
 
-.checks .pass .icon { color: var(--open); }
-.checks .near .icon { color: var(--soon); }
-.checks .fail .icon { color: var(--expired); }
+.checks li.pass .icon { color: var(--open); }
+.checks li.near .icon { color: var(--soon); }
+.checks li.fail .icon { color: var(--expired); }
 
 .result-note {
-  margin: 0.75rem 0 0;
-  font-size: 0.85rem;
+  margin: 0.5rem 0 0.75rem;
+  font-size: 0.84rem;
   color: var(--muted);
 }
 
 .result-link {
-  display: inline-block;
-  margin-top: 0.6rem;
-  font-weight: 500;
-  color: var(--brand);
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--brand-ink);
+  text-decoration: none;
 }
 
-.sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  overflow: hidden;
-  clip: rect(0 0 0 0);
-  white-space: nowrap;
+.result-link:hover {
+  text-decoration: underline;
 }
