@@ -1,0 +1,36 @@
+/* ScholarHub theme: "ink and marigold".
+   Deep ink-blue is the academic, trustworthy base. Marigold is the one warm
+   spark (calls to action, highlights). Green / amber / red are reserved for
+   deadline status, so a colour on a badge always means something. */
+:root {
+  /* surfaces + text */
+  --bg: #f4f5fb;
+  --surface: #ffffff;
+  --ink: #141a3a;
+  --muted: #566086;
+  --line: #dde1f0;
+
+  /* brand */
+  --brand: #1d2a6b;
+  --brand-dark: #121a47;
+  --brand-soft: #e8ebfa;
+
+  /* the warm spark */
+  --accent: #f5b301;
+  --accent-hover: #ffc933;
+
+  /* deadline status (kept semantic) */
+  --open: #1f8f63;
+  --soon: #d98a0b;
+  --expired: #c8412f;
+  --expired-soft: #fbe6e2;
+
+  --focus: #3a55d6;
+
+  --radius: 14px;
+  --shadow: 0 2px 12px rgba(20, 26, 58, 0.08);
+  --max-width: 1100px;
+
+  --font-head: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}

@@ -1,3 +1,5 @@
+import { ANY, fieldsText } from "../data/fields";
+
 // How many percentage points short still counts as "almost there"
 const NEAR_PERCENT_GAP = 5;
 
@@ -17,7 +19,18 @@ export function checkScholarship(s, extra, p) {
       : fail("Level", `Open to ${s.level} applicants only`)
   );
 
-  // 2. Extra rules for this scholarship
+  // 2. Field of study (hard rule). "any" on the student's side skips the check.
+  if (p.field && p.field !== ANY) {
+    const openToAll = s.fields?.includes(ANY);
+    const matches = openToAll || s.fields?.includes(p.field);
+    checks.push(
+      matches
+        ? pass("Field", openToAll ? "Open to all fields" : `Open to your field (${fieldsText(s, 4)})`)
+        : fail("Field", `Only for ${fieldsText(s, 4)}`)
+    );
+  }
+
+  // 3. Extra rules for this scholarship
   (extra?.rules ?? []).forEach((rule) => {
     if (rule.type === "maxAge") {
       checks.push(

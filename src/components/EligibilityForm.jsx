@@ -1,3 +1,4 @@
+import { FIELDS } from "../data/fields";
 import "./EligibilityForm.css";
 
 export default function EligibilityForm({ profile, setProfile, errors, onSubmit }) {
@@ -11,6 +12,16 @@ export default function EligibilityForm({ profile, setProfile, errors, onSubmit 
           <option value="intermediate">Intermediate</option>
           <option value="undergraduate">Bachelor's (undergraduate)</option>
           <option value="postgraduate">Master's or higher (postgraduate)</option>
+        </select>
+      </div>
+
+      <div className="field">
+        <label htmlFor="field">My field of study</label>
+        <select id="field" value={profile.field ?? "any"} onChange={(e) => update("field", e.target.value)}>
+          <option value="any">Any / not sure yet</option>
+          {FIELDS.map((f) => (
+            <option key={f.id} value={f.id}>{f.label}</option>
+          ))}
         </select>
       </div>
 

@@ -12,7 +12,10 @@
     "deadline": "2027-01-15",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://stipendiumhungaricum.hu"
+    "link": "https://stipendiumhungaricum.hu",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-002",
@@ -27,7 +30,10 @@
     "deadline": "2027-01-15",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://stipendiumhungaricum.hu"
+    "link": "https://stipendiumhungaricum.hu",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-003",
@@ -42,7 +48,10 @@
     "deadline": "2027-01-05",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/cgs.aspx"
+    "link": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/cgs.aspx",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-004",
@@ -57,7 +66,10 @@
     "deadline": "2027-01-05",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/cgs.aspx"
+    "link": "https://www.hec.gov.pk/english/HECAnnouncements/Pages/cgs.aspx",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-005",
@@ -72,7 +84,10 @@
     "deadline": "2027-02-20",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://turkiyeburslari.gov.tr"
+    "link": "https://turkiyeburslari.gov.tr",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-006",
@@ -87,7 +102,10 @@
     "deadline": "2027-02-20",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://turkiyeburslari.gov.tr"
+    "link": "https://turkiyeburslari.gov.tr",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-007",
@@ -102,7 +120,10 @@
     "deadline": "2027-01-06",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://www.gatescambridge.org"
+    "link": "https://www.gatescambridge.org",
+    "fields": [
+      "any"
+    ]
   },
   {
     "id": "sch-008",
@@ -117,7 +138,13 @@
     "deadline": "2027-01-06",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program"
+    "link": "https://www.campusfrance.org/en/france-excellence-eiffel-scholarship-program",
+    "fields": [
+      "engineering",
+      "business",
+      "law",
+      "social"
+    ]
   },
   {
     "id": "sch-009",
@@ -132,9 +159,14 @@
     "deadline": "2027-01-03",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://admissions.kaust.edu.sa"
-  }
-  ,{
+    "link": "https://admissions.kaust.edu.sa",
+    "fields": [
+      "engineering",
+      "sciences",
+      "it"
+    ]
+  },
+  {
     "id": "sch-010",
     "name": "LUMS National Outreach Programme (NOP)",
     "provider": "Lahore University of Management Sciences (LUMS)",
@@ -147,6 +179,49 @@
     "deadline": "2027-02-23",
     "addedOn": "2026-12-11",
     "lastVerified": "2026-12-11",
-    "link": "https://nop.lums.edu.pk"
+    "link": "https://nop.lums.edu.pk",
+    "fields": [
+      "any"
+    ]
+  },
+  {
+    "level": "postgraduate",
+    "funding": "partial",
+    "currency": null,
+    "amount": null,
+    "amountPKR": null,
+    "country": "Sweden",
+    "addedOn": "2026-12-13",
+    "lastVerified": "2026-12-13",
+    "deadline": "2027-01-15",
+    "id": "sch-011",
+    "name": "KI Global Master's Scholarship",
+    "provider": "Karolinska Institutet",
+    "amountLabel": "Tuition fees only",
+    "link": "https://education.ki.se/bachelors-masters-studies/scholarships/the-ki-global-masters-scholarships-for-fee-paying-students",
+    "fields": [
+      "health"
+    ]
+  },
+  {
+    "level": "postgraduate",
+    "funding": "partial",
+    "currency": null,
+    "amount": null,
+    "amountPKR": null,
+    "country": "Sweden",
+    "addedOn": "2026-12-13",
+    "lastVerified": "2026-12-13",
+    "deadline": "2027-01-15",
+    "id": "sch-012",
+    "name": "Chalmers IPOET Scholarship",
+    "provider": "Chalmers University of Technology",
+    "amountLabel": "Tuition fee reduction",
+    "link": "https://www.chalmers.se/en/education/application-and-admission/scholarships-for-fee-paying-students/",
+    "fields": [
+      "engineering",
+      "it",
+      "sciences"
+    ]
   }
 ]

@@ -21,7 +21,7 @@
   font-size: 0.8rem;
   font-weight: 700;
   color: var(--brand);
-  background: #e3efe9;
+  background: var(--brand-soft);
   padding: 0.2rem 0.65rem;
   border-radius: 999px;
 }
@@ -59,4 +59,11 @@
 .card .btn {
   margin-top: auto;
   text-align: center;
+}
+
+.card-fields {
+  margin: -0.4rem 0 0.9rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--brand);
 }
