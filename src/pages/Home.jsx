@@ -1,6 +1,9 @@
-import { useEffect, useState } from "react";
+import { useState } from "react";
+import { useSearchParams } from "react-router-dom";
 import scholarships from "../data/scholarships.json";
 import ScholarshipCard from "../components/ScholarshipCard";
+import { FIELDS, matchesField } from "../data/fields";
+import usePageTitle from "../hooks/usePageTitle";
 import "./Home.css";
 
 // Dropdown ki lists data se khud ban jati hain
@@ -10,34 +13,34 @@ const fundings = [...new Set(scholarships.map((s) => s.funding))];
 
 const cap = (text) => text.charAt(0).toUpperCase() + text.slice(1);
 
-// Link (URL) se pehli value parhna
-const getParam = (key, fallback) =>
-  new URLSearchParams(window.location.search).get(key) || fallback;
-
 export default function Home() {
-  const [search, setSearch] = useState(() => getParam("q", ""));
-  const [country, setCountry] = useState(() => getParam("country", "all"));
-  const [level, setLevel] = useState(() => getParam("level", "all"));
-  const [funding, setFunding] = useState(() => getParam("funding", "all"));
-  const [sortBy, setSortBy] = useState(() => getParam("sort", "deadline"));
-  const [hideClosed, setHideClosed] = useState(() => getParam("open", "") === "1");
+  usePageTitle("Scholarships");
+  const [params, setParams] = useSearchParams();
+  const get = (key, fallback) => params.get(key) || fallback;
 
-  // Filters badlein to link (URL) bhi update ho
-  useEffect(() => {
-    const p = new URLSearchParams();
-    if (search) p.set("q", search);
-    if (country !== "all") p.set("country", country);
-    if (level !== "all") p.set("level", level);
-    if (funding !== "all") p.set("funding", funding);
-    if (sortBy !== "deadline") p.set("sort", sortBy);
-    if (hideClosed) p.set("open", "1");
-    const qs = p.toString();
-    window.history.replaceState(
-      null,
-      "",
-      qs ? `?${qs}` : window.location.pathname
-    );
-  }, [search, country, level, funding, sortBy, hideClosed]);
+  const country = get("country", "all");
+  const level = get("level", "all");
+  const field = get("field", "all");
+  const funding = get("funding", "all");
+  const sortBy = get("sort", "deadline");
+  const hideClosed = get("open", "") === "1";
+
+  // Filters live in the link, so a filtered list can be bookmarked or shared
+  function update(key, value, fallback = "all") {
+    const next = new URLSearchParams(params);
+    if (!value || value === fallback) next.delete(key);
+    else next.set(key, value);
+    setParams(next, { replace: true });
+  }
+
+  // The search box keeps its own text so typing never lags; the link follows it
+  const urlSearch = params.get("q") ?? "";
+  const [search, setSearch] = useState(urlSearch);
+  const [seenUrlSearch, setSeenUrlSearch] = useState(urlSearch);
+  if (urlSearch !== seenUrlSearch) {
+    setSeenUrlSearch(urlSearch);
+    setSearch(urlSearch);
+  }
 
   const today = new Date();
   today.setHours(0, 0, 0, 0);
@@ -50,10 +53,11 @@ export default function Home() {
     })
     .filter((s) => country === "all" || s.country === country)
     .filter((s) => level === "all" || s.level === level)
+    .filter((s) => matchesField(s, field))
     .filter((s) => funding === "all" || s.funding === funding)
     .filter((s) => !hideClosed || !isClosed(s))
     .sort((a, b) => {
-      if (sortBy === "amount") return b.amountPKR - a.amountPKR;
+      if (sortBy === "amount") return (b.amountPKR ?? -1) - (a.amountPKR ?? -1);
       if (sortBy === "newest") return new Date(b.addedOn) - new Date(a.addedOn);
 
       // Deadline: closed wali scholarships sab se neeche
@@ -65,15 +69,13 @@ export default function Home() {
     search !== "" ||
     country !== "all" ||
     level !== "all" ||
+    field !== "all" ||
     funding !== "all" ||
     hideClosed;
 
   function clearAll() {
     setSearch("");
-    setCountry("all");
-    setLevel("all");
-    setFunding("all");
-    setHideClosed(false);
+    setParams({}, { replace: true });
   }
 
   return (
@@ -90,13 +92,16 @@ export default function Home() {
           aria-label="Search scholarships"
           placeholder="Search by scholarship name or provider..."
           value={search}
-          onChange={(e) => setSearch(e.target.value)}
+          onChange={(e) => {
+            setSearch(e.target.value);
+            update("q", e.target.value, "");
+          }}
         />
 
         <select
           aria-label="Filter by country"
           value={country}
-          onChange={(e) => setCountry(e.target.value)}
+          onChange={(e) => update("country", e.target.value)}
         >
           <option value="all">All countries</option>
           {countries.map((c) => (
@@ -109,7 +114,7 @@ export default function Home() {
         <select
           aria-label="Filter by level"
           value={level}
-          onChange={(e) => setLevel(e.target.value)}
+          onChange={(e) => update("level", e.target.value)}
         >
           <option value="all">All levels</option>
           {levels.map((l) => (
@@ -120,9 +125,22 @@ export default function Home() {
         </select>
 
         <select
+          aria-label="Filter by field of study"
+          value={field}
+          onChange={(e) => update("field", e.target.value)}
+        >
+          <option value="all">All fields</option>
+          {FIELDS.map((f) => (
+            <option key={f.id} value={f.id}>
+              {f.label}
+            </option>
+          ))}
+        </select>
+
+        <select
           aria-label="Filter by funding"
           value={funding}
-          onChange={(e) => setFunding(e.target.value)}
+          onChange={(e) => update("funding", e.target.value)}
         >
           <option value="all">All funding</option>
           {fundings.map((f) => (
@@ -135,7 +153,7 @@ export default function Home() {
         <select
           aria-label="Sort scholarships"
           value={sortBy}
-          onChange={(e) => setSortBy(e.target.value)}
+          onChange={(e) => update("sort", e.target.value, "deadline")}
         >
           <option value="deadline">Sort: Deadline (soonest)</option>
           <option value="amount">Sort: Amount (highest)</option>
@@ -146,7 +164,7 @@ export default function Home() {
           <input
             type="checkbox"
             checked={hideClosed}
-            onChange={(e) => setHideClosed(e.target.checked)}
+            onChange={(e) => update("open", e.target.checked ? "1" : "", "")}
           />
           Hide closed
         </label>
@@ -160,7 +178,13 @@ export default function Home() {
 
       {results.length === 0 ? (
         <div className="empty">
-          <p>No scholarships match your search. Try a different word or filter.</p>
+          <h3>No scholarships match</h3>
+          <p>Try a different word, or loosen one of the filters.</p>
+          {hasFilters && (
+            <button type="button" className="btn" onClick={clearAll}>
+              Clear all filters
+            </button>
+          )}
         </div>
       ) : (
         <section className="grid">

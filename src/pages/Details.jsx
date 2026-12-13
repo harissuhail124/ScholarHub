@@ -1,3 +1,6 @@
+import usePageTitle from "../hooks/usePageTitle";
+import { formatAmount } from "../utils/money";
+import { fieldsText } from "../data/fields";
 import SaveButton from "../components/SaveButton";
 import StatusSelect from "../components/StatusSelect";
 import { Link, useParams } from "react-router-dom";
@@ -15,6 +18,7 @@ export default function Details() {
   const [myDocs, setMyDocs] = useLocalStorage("sh_docs", {});
 
   const s = scholarships.find((item) => item.id === id);
+  usePageTitle(s?.name);
   const d = details[id];
 
   if (!s || !d) {
@@ -22,7 +26,7 @@ export default function Details() {
       <div className="empty">
         <h2>Scholarship not found</h2>
         <p>This scholarship may have been removed, or the link is wrong.</p>
-        <Link to="/" className="btn">Back to all scholarships</Link>
+        <Link to="/scholarships" className="btn">Back to all scholarships</Link>
       </div>
     );
   }
@@ -32,7 +36,7 @@ export default function Details() {
 
   return (
     <article className="details">
-      <Link to="/" className="back">← All scholarships</Link>
+      <Link to="/scholarships" className="back">← All scholarships</Link>
 
       <header className="details-head">
         <div className="details-meta">
@@ -50,11 +54,15 @@ export default function Details() {
 
       <dl className="key-facts">
         <div>
-          <dt>Amount (per year)</dt>
-          <dd>{s.currency} {s.amount.toLocaleString("en-US")}</dd>
-          {s.currency !== "PKR" && (
+          <dt>{s.amount == null ? "Funding value" : "Amount (per year)"}</dt>
+          <dd>{formatAmount(s)}</dd>
+          {s.amount != null && s.currency !== "PKR" && (
             <small>about PKR {s.amountPKR.toLocaleString("en-US")}</small>
           )}
+        </div>
+        <div>
+          <dt>Field of study</dt>
+          <dd>{fieldsText(s, 4)}</dd>
         </div>
         <div>
           <dt>Funding</dt>

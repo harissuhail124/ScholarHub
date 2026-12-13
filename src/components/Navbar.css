@@ -2,8 +2,12 @@
   position: sticky;
   top: 0;
   z-index: 10;
-  background: var(--surface);
-  border-bottom: 1px solid var(--line);
+  background: var(--brand-dark);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.navbar :focus-visible {
+  outline-color: var(--accent);
 }
 
 .navbar-inner {
@@ -16,9 +20,9 @@
 .brand {
   font-family: var(--font-head);
   font-size: 1.5rem;
-  font-weight: 700;
+  font-weight: 800;
   text-decoration: none;
-  color: var(--brand);
+  color: #fff;
 }
 
 .brand span {
@@ -33,7 +37,7 @@
 
 .nav-links a:not(.btn) {
   text-decoration: none;
-  color: var(--muted);
+  color: rgba(255, 255, 255, 0.74);
   font-weight: 500;
   padding: 0.25rem 0;
   border-bottom: 2px solid transparent;
@@ -41,19 +45,19 @@
 
 .nav-links a:not(.btn):hover,
 .nav-links a.active {
-  color: var(--ink);
+  color: #fff;
   border-bottom-color: var(--accent);
 }
 
 .menu-toggle {
   display: none;
   background: none;
-  border: 1px solid var(--line);
+  border: 1px solid rgba(255, 255, 255, 0.3);
   border-radius: 8px;
   font-size: 1.25rem;
   padding: 0.25rem 0.6rem;
   cursor: pointer;
-  color: var(--ink);
+  color: #fff;
 }
 
 @media (max-width: 768px) {
@@ -71,11 +75,31 @@
     align-items: flex-start;
     gap: 1rem;
     padding: 1.25rem;
-    background: var(--surface);
-    border-bottom: 1px solid var(--line);
+    background: var(--brand-dark);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
   }
 
   .nav-links.open {
     display: flex;
   }
+}
+
+.nav-user {
+  color: #fff;
+  font-weight: 700;
+}
+
+.nav-logout {
+  padding: 0.4rem 0.9rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 10px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-logout:hover {
+  background: rgba(255, 255, 255, 0.12);
 }

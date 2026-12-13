@@ -1,3 +1,4 @@
+import usePageTitle from "../hooks/usePageTitle";
 import { useMemo, useState } from "react";
 import scholarships from "../data/scholarships.json";
 import eligibility from "../data/eligibility.json";
@@ -7,9 +8,10 @@ import useLocalStorage from "../hooks/useLocalStorage";
 import { checkAll, validateProfile } from "../utils/eligibility";
 import "./Eligibility.css";
 
-const emptyProfile = { level: "undergraduate", age: "", percent: "", needsSupport: false };
+const emptyProfile = { level: "undergraduate", field: "any", age: "", percent: "", needsSupport: false };
 
 export default function Eligibility() {
+  usePageTitle("Am I eligible?");
   const [profile, setProfile] = useLocalStorage("sh_profile", emptyProfile);
   const [errors, setErrors] = useState({});
   const [checked, setChecked] = useState(false);
@@ -27,6 +29,7 @@ export default function Eligibility() {
     if (Object.keys(validateProfile(profile)).length > 0) return null;
     return checkAll(scholarships, eligibility, {
       level: profile.level,
+      field: profile.field ?? "any",
       age: Number(profile.age),
       percent: Number(profile.percent),
       needsSupport: profile.needsSupport,

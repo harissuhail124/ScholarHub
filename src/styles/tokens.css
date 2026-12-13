@@ -1,22 +1,104 @@
+/* ScholarHub Design System: "Midnight Sapphire & Warm Gold"
+   Light mode is clean alabaster + deep indigo + warm marigold.
+   Dark mode (html[data-theme="dark"]) shifts to obsidian navy + soft sky-indigo + luminous amber.
+   Semantic colors (open/soon/expired) are preserved across both themes. */
+
 :root {
-  --bg: #faf6ee;
-  --surface: #fffdf8;
-  --ink: #1d2b24;
-  --muted: #5d6b63;
-  --line: #e5ddcb;
+  color-scheme: light;
 
-  --brand: #1f5f4a;
-  --brand-dark: #164636;
-  --accent: #e8a21a;
+  /* Surfaces & Typography */
+  --bg: #f6f7fb;
+  --bg-elevated: #eef1f9;
+  --surface: #ffffff;
+  --surface-hover: #f9faff;
+  --ink: #0f172a;
+  --ink-soft: #27324d;
+  --muted: #5a6585;
+  --line: #dfe4f2;
+  --line-strong: #c8d0e7;
 
-  --open: #2f8f5b;
-  --soon: #d98a0b;
-  --expired: #b3402f;
+  /* Brand */
+  --brand: #1e3a8a;
+  --brand-mid: #284bb3;
+  --brand-dark: #0f1b44;
+  --brand-soft: #e9eefc;
+  --brand-ink: #1e3a8a;
 
-  --radius: 12px;
-  --shadow: 0 2px 10px rgba(29, 43, 36, 0.08);
-  --max-width: 1100px;
+  /* Warm Spark Accent */
+  --accent: #f59e0b;
+  --accent-hover: #fbbf24;
+  --accent-soft: #fef3c7;
+  --accent-ink: #111827;
 
-  --font-head: "Fraunces", Georgia, serif;
+  /* Hero / Dark Band Surfaces */
+  --hero-bg: radial-gradient(1200px 600px at 85% -10%, rgba(59, 130, 246, 0.25), transparent 60%),
+    radial-gradient(800px 500px at 10% 100%, rgba(245, 158, 11, 0.16), transparent 60%),
+    linear-gradient(145deg, #0b1332 0%, #162454 55%, #1e3375 100%);
+  --nav-bg: rgba(11, 19, 50, 0.94);
+
+  /* Semantic Statuses */
+  --open: #059669;
+  --open-soft: #d1fae5;
+  --soon: #d97706;
+  --soon-soft: #fef3c7;
+  --expired: #dc2626;
+  --expired-soft: #fee2e2;
+
+  --focus: #3b82f6;
+
+  /* Radii, Shadows & Layout */
+  --radius: 14px;
+  --radius-sm: 10px;
+  --radius-lg: 20px;
+  --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow: 0 6px 20px rgba(15, 23, 42, 0.07);
+  --shadow-lg: 0 16px 40px rgba(15, 23, 42, 0.12);
+  --max-width: 1160px;
+
+  --font-head: "Bricolage Grotesque", "DM Sans", system-ui, sans-serif;
   --font-body: "DM Sans", system-ui, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+
+  --bg: #090e1c;
+  --bg-elevated: #11192e;
+  --surface: #131c34;
+  --surface-hover: #192442;
+  --ink: #f1f5f9;
+  --ink-soft: #cbd5e1;
+  --muted: #94a3b8;
+  --line: #243152;
+  --line-strong: #33436e;
+
+  --brand: #3b82f6;
+  --brand-mid: #60a5fa;
+  --brand-dark: #090e1c;
+  --brand-soft: rgba(59, 130, 246, 0.16);
+  --brand-ink: #93c5fd;
+
+  --accent: #fbbf24;
+  --accent-hover: #fcd34d;
+  --accent-soft: rgba(251, 191, 36, 0.16);
+  --accent-ink: #0f172a;
+
+  --hero-bg: radial-gradient(1100px 550px at 85% -10%, rgba(59, 130, 246, 0.22), transparent 60%),
+    radial-gradient(800px 500px at 10% 100%, rgba(251, 191, 36, 0.12), transparent 60%),
+    linear-gradient(145deg, #050914 0%, #0d1633 55%, #162452 100%);
+  --nav-bg: rgba(7, 11, 24, 0.9);
+
+  --open: #34d399;
+  --open-soft: rgba(16, 185, 129, 0.16);
+  --soon: #fbbf24;
+  --soon-soft: rgba(245, 158, 11, 0.16);
+  --expired: #f87171;
+  --expired-soft: rgba(239, 68, 68, 0.16);
+
+  --focus: #60a5fa;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.35);
+  --shadow: 0 8px 24px rgba(0, 0, 0, 0.38);
+  --shadow-lg: 0 20px 44px rgba(0, 0, 0, 0.55);
 }

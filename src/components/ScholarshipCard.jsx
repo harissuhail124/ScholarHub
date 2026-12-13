@@ -2,6 +2,8 @@ import SaveButton from "./SaveButton";
 import { Link } from "react-router-dom";
 import Countdown from "./Countdown";
 import { formatDate } from "../utils/dates";
+import { formatAmount } from "../utils/money";
+import { fieldsText } from "../data/fields";
 import "./ScholarshipCard.css";
 
 export default function ScholarshipCard({ s }) {
@@ -14,11 +16,12 @@ export default function ScholarshipCard({ s }) {
 
       <h3>{s.name}</h3>
       <p className="provider">{s.provider} · {s.country}</p>
+      <p className="card-fields">Field: {fieldsText(s)}</p>
 
       <dl className="facts">
         <div>
           <dt>Amount</dt>
-          <dd>{s.currency} {s.amount.toLocaleString("en-US")}</dd>
+          <dd>{formatAmount(s)}</dd>
         </div>
         <div>
           <dt>Funding</dt>

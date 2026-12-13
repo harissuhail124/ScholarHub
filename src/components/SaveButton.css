@@ -11,7 +11,7 @@
 }
 
 .save-btn:hover {
-  background: #e3efe9;
+  background: var(--brand-soft);
 }
 
 .save-btn.on {

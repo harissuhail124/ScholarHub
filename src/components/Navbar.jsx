@@ -1,11 +1,10 @@
 import { useState } from "react";
-import { NavLink, Link, useNavigate } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import useAuth from "../context/useAuth";
 import "./Navbar.css";
-import "./NavbarAuth.css";
 
 const links = [
-  { to: "/", label: "Scholarships" },
+  { to: "/scholarships", label: "Scholarships" },
   { to: "/eligibility", label: "Am I eligible?" },
   { to: "/calendar", label: "Calendar" },
   { to: "/dashboard", label: "Dashboard" },
@@ -13,21 +12,12 @@ const links = [
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);
-  const { user, logOut } = useAuth();
-  const navigate = useNavigate();
-
-  const close = () => setOpen(false);
-
-  const handleLogOut = () => {
-    logOut();
-    close();
-    navigate("/");
-  };
+  const { user, logout } = useAuth();
 
   return (
     <header className="navbar">
       <div className="container navbar-inner">
-        <Link to="/" className="brand" onClick={close}>
+        <Link to="/" className="brand" onClick={() => setOpen(false)}>
           Scholar<span>Hub</span>
         </Link>
 
@@ -42,20 +32,30 @@ export default function Navbar() {
 
         <nav className={open ? "nav-links open" : "nav-links"}>
           {links.map((l) => (
-            <NavLink key={l.to} to={l.to} end={l.to === "/"} onClick={close}>
+            <NavLink
+              key={l.to}
+              to={l.to}
+              onClick={() => setOpen(false)}
+            >
               {l.label}
             </NavLink>
           ))}
-
           {user ? (
             <>
               <span className="nav-user">Hi, {user.name.split(" ")[0]}</span>
-              <button type="button" className="btn ghost" onClick={handleLogOut}>
+              <button
+                type="button"
+                className="nav-logout"
+                onClick={() => {
+                  logout();
+                  setOpen(false);
+                }}
+              >
                 Log out
               </button>
             </>
           ) : (
-            <Link to="/login" className="btn" onClick={close}>
+            <Link to="/login" className="btn btn-accent" onClick={() => setOpen(false)}>
               Log in
             </Link>
           )}

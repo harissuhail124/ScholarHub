@@ -17,7 +17,7 @@
 }
 
 .btn.alt:hover {
-  background: #e3efe9;
+  background: var(--brand-soft);
 }
 
 .stats {
@@ -194,5 +194,5 @@
 }
 
 .remove:hover {
-  background: #f8e4e0;
+  background: var(--expired-soft);
 }

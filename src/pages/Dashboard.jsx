@@ -1,3 +1,4 @@
+import usePageTitle from "../hooks/usePageTitle";
 import { Link } from "react-router-dom";
 import scholarships from "../data/scholarships.json";
 import details from "../data/details.json";
@@ -11,6 +12,7 @@ import { STATUSES } from "../utils/status";
 import "./Dashboard.css";
 
 export default function Dashboard() {
+  usePageTitle("My dashboard");
   const { saved, toggleSave, getStatus } = useUserData();
   const [myDocs] = useLocalStorage("sh_docs", {});
 
@@ -34,7 +36,7 @@ export default function Dashboard() {
           <h3>No saved scholarships yet</h3>
           <p>Save scholarships to track deadlines, documents and progress here.</p>
           <div className="empty-actions">
-            <Link to="/" className="btn">Browse scholarships</Link>
+            <Link to="/scholarships" className="btn">Browse scholarships</Link>
             <Link to="/eligibility" className="btn alt">Check my eligibility</Link>
           </div>
         </div>

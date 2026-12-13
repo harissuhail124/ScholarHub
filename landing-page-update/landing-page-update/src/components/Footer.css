@@ -1,0 +1,26 @@
+.footer {
+  background: var(--brand-dark);
+  color: rgba(255, 255, 255, 0.72);
+  padding: 2rem 0;
+  font-size: 0.9rem;
+}
+
+.footer :focus-visible {
+  outline-color: var(--accent);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.footer p {
+  margin: 0.4rem 0 0;
+  max-width: 46ch;
+}
+
+.footer-note {
+  max-width: 40ch;
+}
