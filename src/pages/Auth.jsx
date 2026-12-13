@@ -1,145 +1,213 @@
 import { useState } from "react";
-import { Link, useNavigate, useSearchParams } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import useAuth from "../context/useAuth";
-import usePageTitle from "../hooks/usePageTitle";
+import useUserData from "../context/useUserData";
+import { useToast } from "../context/useToast";
+import { validateSignUp, validateLogIn } from "../utils/auth";
 import "./Auth.css";
 
-const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
-
-function validate(mode, v) {
-  const errors = {};
-  if (mode === "signup" && v.name.trim().length < 2) errors.name = "Enter your name";
-  if (!EMAIL.test(v.email.trim())) errors.email = "Enter a valid email, like name@example.com";
-  if (mode === "signup") {
-    if (v.password.length < 8 || !/[a-zA-Z]/.test(v.password) || !/\d/.test(v.password)) {
-      errors.password = "Use at least 8 characters, with a letter and a number";
-    }
-    if (v.confirm !== v.password) errors.confirm = "The passwords do not match";
-  } else if (v.password === "") {
-    errors.password = "Enter your password";
-  }
-  return errors;
-}
+const emptyForm = { name: "", email: "", password: "", confirm: "" };
 
 export default function Auth() {
-  const [params, setParams] = useSearchParams();
-  const mode = params.get("mode") === "signup" ? "signup" : "login";
-  usePageTitle(mode === "signup" ? "Create account" : "Log in");
-
-  const { user, login, signup, logout } = useAuth();
+  const { user, signUp, logIn, logOut } = useAuth();
+  const { saved } = useUserData();
+  const { showToast } = useToast();
   const navigate = useNavigate();
-  const [values, setValues] = useState({ name: "", email: "", password: "", confirm: "" });
+  const location = useLocation();
+
+  const from = location.state?.from ?? "/dashboard";
+  const notice = location.state?.message;
+
+  const [mode, setMode] = useState("login");
+  const [form, setForm] = useState(emptyForm);
   const [errors, setErrors] = useState({});
   const [formError, setFormError] = useState("");
-  const [show, setShow] = useState(false);
   const [busy, setBusy] = useState(false);
+  const [showPassword, setShowPassword] = useState(false);
 
-  const set = (key) => (e) => {
-    setValues({ ...values, [key]: e.target.value });
-    if (errors[key]) setErrors({ ...errors, [key]: undefined });
-  };
+  const isSignUp = mode === "signup";
+  const update = (key, value) => setForm({ ...form, [key]: value });
 
-  function switchMode(next) {
-    setParams(next === "signup" ? { mode: "signup" } : {}, { replace: true });
+  const switchMode = (next) => {
+    setMode(next);
+    setForm(emptyForm);
     setErrors({});
     setFormError("");
-  }
+  };
 
-  async function handleSubmit(e) {
+  const handleSubmit = async (e) => {
     e.preventDefault();
-    const found = validate(mode, values);
-    setErrors(found);
     setFormError("");
+
+    const found = isSignUp ? validateSignUp(form) : validateLogIn(form);
+    setErrors(found);
     if (Object.keys(found).length > 0) return;
 
     setBusy(true);
-    const result = mode === "signup" ? await signup(values) : await login(values);
-    setBusy(false);
-    if (result.ok) navigate("/dashboard");
-    else setFormError(result.error);
-  }
+    try {
+      if (isSignUp) {
+        await signUp(form);
+        showToast("Account created — welcome to ScholarHub!");
+      } else {
+        await logIn(form);
+        showToast("Logged in successfully");
+      }
+      navigate(from, { replace: true });
+    } catch (err) {
+      setFormError(err.message || "Something went wrong. Please try again.");
+    } finally {
+      setBusy(false);
+    }
+  };
 
   if (user) {
     return (
-      <div className="auth-card">
-        <h1>You're logged in</h1>
-        <p className="auth-sub">Signed in as {user.name} ({user.email}).</p>
-        <div className="auth-actions">
-          <Link to="/dashboard" className="btn">Go to my dashboard</Link>
-          <button type="button" className="btn alt" onClick={logout}>Log out</button>
+      <div className="auth-wrap">
+        <div className="auth-card">
+          <span className="auth-kicker">Student account</span>
+          <h1>Signed in as {user.name}</h1>
+          <p className="auth-sub">
+            Email: <strong>{user.email}</strong> · Currently tracking{" "}
+            <strong>{saved.length}</strong> saved scholarship{saved.length === 1 ? "" : "s"}.
+          </p>
+          <div className="auth-actions">
+            <Link to="/dashboard" className="btn">Open my dashboard</Link>
+            <Link to="/scholarships" className="btn btn-outline">Browse scholarships</Link>
+            <button
+              type="button"
+              className="btn btn-outline"
+              onClick={() => {
+                logOut();
+                showToast("Logged out");
+              }}
+            >
+              Log out
+            </button>
+          </div>
         </div>
       </div>
     );
   }
 
-  const isSignup = mode === "signup";
-
   return (
-    <div className="auth-card">
-      <h1>{isSignup ? "Create your account" : "Welcome back"}</h1>
-      <p className="auth-sub">
-        {isSignup
-          ? "Save scholarships, tick off documents and track every application in one place."
-          : "Log in to see your saved scholarships and application progress."}
-      </p>
+    <div className="auth-wrap">
+      <div className="auth-card">
+        <span className="auth-kicker">ScholarHub account</span>
+        <h1>{isSignUp ? "Create your student profile" : "Welcome back"}</h1>
+        <p className="auth-sub">
+          {isSignUp
+            ? "Save scholarships, track document readiness, and organize your application pipeline."
+            : "Log in to access your saved scholarships and application progress."}
+        </p>
 
-      <form onSubmit={handleSubmit} noValidate>
-        {isSignup && (
-          <div className="auth-field">
-            <label htmlFor="name">Full name</label>
-            <input id="name" autoComplete="name" value={values.name} onChange={set("name")} aria-invalid={Boolean(errors.name)} />
-            {errors.name && <p className="auth-error">{errors.name}</p>}
-          </div>
-        )}
+        {notice && <p className="auth-notice" role="status">{notice}</p>}
 
-        <div className="auth-field">
-          <label htmlFor="email">Email</label>
-          <input id="email" type="email" autoComplete="email" inputMode="email" value={values.email} onChange={set("email")} aria-invalid={Boolean(errors.email)} />
-          {errors.email && <p className="auth-error">{errors.email}</p>}
+        <div className="auth-tabs" role="tablist">
+          <button
+            type="button"
+            role="tab"
+            aria-selected={!isSignUp}
+            className={!isSignUp ? "active" : ""}
+            onClick={() => switchMode("login")}
+          >
+            Log in
+          </button>
+          <button
+            type="button"
+            role="tab"
+            aria-selected={isSignUp}
+            className={isSignUp ? "active" : ""}
+            onClick={() => switchMode("signup")}
+          >
+            Sign up
+          </button>
         </div>
 
-        <div className="auth-field">
-          <label htmlFor="password">Password</label>
-          <div className="auth-password">
+        <form className="auth-form" onSubmit={handleSubmit} noValidate>
+          {isSignUp && (
+            <div className="auth-field">
+              <label htmlFor="name">Full name</label>
+              <input
+                id="name"
+                type="text"
+                autoComplete="name"
+                placeholder="e.g. Ayesha Khan"
+                value={form.name}
+                onChange={(e) => update("name", e.target.value)}
+                aria-invalid={Boolean(errors.name)}
+              />
+              {errors.name && <p className="auth-error">{errors.name}</p>}
+            </div>
+          )}
+
+          <div className="auth-field">
+            <label htmlFor="email">Email</label>
+            <input
+              id="email"
+              type="email"
+              autoComplete="email"
+              placeholder="student@university.edu.pk"
+              value={form.email}
+              onChange={(e) => update("email", e.target.value)}
+              aria-invalid={Boolean(errors.email)}
+            />
+            {errors.email && <p className="auth-error">{errors.email}</p>}
+          </div>
+
+          <div className="auth-field">
+            <div className="auth-pw-head">
+              <label htmlFor="password">Password</label>
+              <button
+                type="button"
+                className="link-btn"
+                onClick={() => setShowPassword((v) => !v)}
+              >
+                {showPassword ? "Hide" : "Show"}
+              </button>
+            </div>
             <input
               id="password"
-              type={show ? "text" : "password"}
-              autoComplete={isSignup ? "new-password" : "current-password"}
-              value={values.password}
-              onChange={set("password")}
+              type={showPassword ? "text" : "password"}
+              autoComplete={isSignUp ? "new-password" : "current-password"}
+              value={form.password}
+              onChange={(e) => update("password", e.target.value)}
               aria-invalid={Boolean(errors.password)}
             />
-            <button type="button" className="auth-show" onClick={() => setShow(!show)} aria-pressed={show}>
-              {show ? "Hide" : "Show"}
-            </button>
+            {errors.password && <p className="auth-error">{errors.password}</p>}
           </div>
-          {errors.password && <p className="auth-error">{errors.password}</p>}
-        </div>
 
-        {isSignup && (
-          <div className="auth-field">
-            <label htmlFor="confirm">Confirm password</label>
-            <input id="confirm" type={show ? "text" : "password"} autoComplete="new-password" value={values.confirm} onChange={set("confirm")} aria-invalid={Boolean(errors.confirm)} />
-            {errors.confirm && <p className="auth-error">{errors.confirm}</p>}
-          </div>
-        )}
+          {isSignUp && (
+            <div className="auth-field">
+              <label htmlFor="confirm">Confirm password</label>
+              <input
+                id="confirm"
+                type={showPassword ? "text" : "password"}
+                autoComplete="new-password"
+                value={form.confirm}
+                onChange={(e) => update("confirm", e.target.value)}
+                aria-invalid={Boolean(errors.confirm)}
+              />
+              {errors.confirm && <p className="auth-error">{errors.confirm}</p>}
+            </div>
+          )}
 
-        {formError && <p className="auth-error auth-form-error" role="alert">{formError}</p>}
+          {formError && <p className="auth-error auth-form-error" role="alert">{formError}</p>}
 
-        <button type="submit" className="btn btn-lg auth-submit" disabled={busy}>
-          {busy ? "Please wait..." : isSignup ? "Create account" : "Log in"}
-        </button>
-      </form>
+          <button type="submit" className="btn btn-lg auth-submit" disabled={busy}>
+            {busy ? "Please wait..." : isSignUp ? "Create account" : "Log in"}
+          </button>
+        </form>
 
-      <p className="auth-switch">
-        {isSignup ? "Already have an account? " : "New to ScholarHub? "}
-        <button type="button" className="link-btn" onClick={() => switchMode(isSignup ? "login" : "signup")}>
-          {isSignup ? "Log in" : "Create an account"}
-        </button>
-      </p>
-      <p className="auth-note">
-        Your account is saved in this browser only. This is a student project, so please do not reuse a real password.
-      </p>
+        <p className="auth-switch">
+          {isSignUp ? "Already have an account? " : "New to ScholarHub? "}
+          <button type="button" className="link-btn" onClick={() => switchMode(isSignUp ? "login" : "signup")}>
+            {isSignUp ? "Log in" : "Create an account"}
+          </button>
+        </p>
+        <p className="auth-note">
+          Your account is stored locally in this browser. As this is a student project, please avoid reusing a sensitive real password.
+        </p>
+      </div>
     </div>
   );
 }

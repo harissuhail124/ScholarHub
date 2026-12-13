@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { Routes, Route, Outlet, useLocation } from "react-router-dom";
+import { Routes, Route, Outlet, Link, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import Landing from "./pages/Landing";
@@ -9,14 +9,23 @@ import Eligibility from "./pages/Eligibility";
 import Calendar from "./pages/Calendar";
 import Dashboard from "./pages/Dashboard";
 import Auth from "./pages/Auth";
-import NotFound from "./pages/NotFound";
 
 // Every page except the landing page sits in the normal centred container
 function PageLayout() {
   return (
-    <main id="main" tabIndex={-1} className="container page">
+    <main className="container page">
       <Outlet />
     </main>
+  );
+}
+
+function NotFound() {
+  return (
+    <div className="empty">
+      <h1>Page not found</h1>
+      <p>The page you’re looking for doesn’t exist or may have moved.</p>
+      <Link to="/scholarships" className="btn">Browse scholarships</Link>
+    </div>
   );
 }
 
@@ -33,26 +42,9 @@ export default function App() {
   return (
     <>
       <ScrollToTop />
-      <a
-        href="#main"
-        className="skip-link"
-        onClick={(e) => {
-          e.preventDefault();
-          document.getElementById("main")?.focus();
-        }}
-      >
-        Skip to content
-      </a>
       <Navbar />
       <Routes>
-        <Route
-          path="/"
-          element={
-            <main id="main" tabIndex={-1}>
-              <Landing />
-            </main>
-          }
-        />
+        <Route path="/" element={<Landing />} />
         <Route element={<PageLayout />}>
           <Route path="/scholarships" element={<Home />} />
           <Route path="/scholarship/:id" element={<Details />} />

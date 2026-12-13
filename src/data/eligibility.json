@@ -87,5 +87,2576 @@
   "sch-012": {
     "rules": [],
     "note": "Chalmers says the scholarship deadline matches the programme application deadline (15 January 2027). The checker only compares your level and field."
+  },
+  "sch-013": {
+    "rules": [],
+    "note": "Requires 2 years (2,800 hours) of work experience and return-home commitment."
+  },
+  "sch-014": {
+    "rules": [],
+    "note": "GRE is mandatory for application. Clinical medicine tracks are not funded under Fulbright."
+  },
+  "sch-015": {
+    "rules": [
+      {
+        "type": "needsSupport"
+      }
+    ],
+    "note": "Requires parallel submission on HEC E-Portal with valid HAT score."
+  },
+  "sch-016": {
+    "rules": [],
+    "note": "Applicants must return to Pakistan for at least 2 years after graduation."
+  },
+  "sch-017": {
+    "rules": [],
+    "note": "Requires two separate applications: Knight-Hennessy Scholars and your Stanford degree program."
+  },
+  "sch-018": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 28
+      }
+    ],
+    "note": "Applicants must be between 18 and 28 years old at the August enrollment cutoff."
+  },
+  "sch-019": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 25
+      }
+    ],
+    "note": "One of the most competitive awards globally; age limits vary slightly by degree track (check Rhodes Pakistan criteria)."
+  },
+  "sch-020": {
+    "rules": [],
+    "note": "Automatic consideration—no separate Clarendon application form required."
+  },
+  "sch-021": {
+    "rules": [
+      {
+        "type": "minPercent",
+        "value": 85
+      }
+    ],
+    "note": "Typically requires ranking in the top 10% of your undergraduate cohort."
+  },
+  "sch-022": {
+    "rules": [
+      {
+        "type": "minPercent",
+        "value": 85
+      }
+    ],
+    "note": "Requires an official nomination from your high school."
+  },
+  "sch-023": {
+    "rules": [],
+    "note": "Individual EMJM programmes set their own closing dates between October and March."
+  },
+  "sch-024": {
+    "rules": [],
+    "note": "Covers PhD research in Computing, AI, Engineering, and Biomedical Sciences."
+  },
+  "sch-025": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 35
+      }
+    ],
+    "note": "Intended for PhD, research fellowships, and postdocs—not taught Master's degrees."
+  },
+  "sch-026": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 24
+      },
+      {
+        "type": "minPercent",
+        "value": 75
+      }
+    ],
+    "note": "Embassy Track includes written subject exams in Islamabad/Karachi/Lahore."
+  },
+  "sch-027": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 35
+      }
+    ],
+    "note": "Available via both Embassy Track (May) and University Recommendation Track (autumn)."
+  },
+  "sch-028": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 35
+      }
+    ],
+    "note": "Requires 2 years of full-time professional work experience."
+  },
+  "sch-029": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 40
+      },
+      {
+        "type": "minPercent",
+        "value": 80
+      }
+    ],
+    "note": "Requires 80%+ (or CGPA 2.64/4.0) and includes 1 year of Korean language study."
+  },
+  "sch-030": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 30
+      },
+      {
+        "type": "needsSupport"
+      }
+    ],
+    "note": "Awarded on a 50% grant, 50% loan basis; strict financial-need verification applies."
+  },
+  "sch-031": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 40
+      },
+      {
+        "type": "minPercent",
+        "value": 75
+      }
+    ],
+    "note": "Targets priority fields including ICT, Engineering, Biotechnology, and Economics."
+  },
+  "sch-032": {
+    "rules": [
+      {
+        "type": "maxAge",
+        "value": 35
+      }
+    ],
+    "note": "Covers Diploma, Bachelor's (age 18–25), and Master's (up to age 35)."
+  },
+  "sch-033": {
+    "rules": [
+      {
+        "type": "needsSupport"
+      }
+    ],
+    "note": "Deadlines vary slightly by Pakistani public university intake (Fall/Spring)."
+  },
+  "sch-034": {
+    "rules": [
+      {
+        "type": "minPercent",
+        "value": 60
+      },
+      {
+        "type": "needsSupport"
+      }
+    ],
+    "note": "Requires at least 60% marks and family income below the current PEEF threshold."
+  },
+  "sch-035": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-036": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-037": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-038": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-039": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-040": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-041": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-042": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-043": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-044": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-045": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-046": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-047": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-048": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-049": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-050": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-051": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-052": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-053": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-054": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-055": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-056": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-057": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-058": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-059": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-060": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-061": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-062": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-063": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-064": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-065": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-066": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-067": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-068": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-069": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-070": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-071": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-072": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-073": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-074": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-075": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-076": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-077": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-078": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-079": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-080": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-081": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-082": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-083": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-084": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-085": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-086": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-087": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-088": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-089": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-090": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-091": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-092": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-093": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-094": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-095": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-096": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-097": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-098": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-099": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-100": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-101": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-102": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-103": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-104": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-105": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-106": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-107": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-108": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-109": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-110": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-111": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-112": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-113": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-114": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-115": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-116": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-117": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-118": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-119": {
+    "rules": [],
+    "note": "Competitiveness: Very High · Cycle: Rolling / Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-120": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-121": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-122": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-123": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-124": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-125": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-126": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-127": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-128": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-129": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-130": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-131": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-132": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-133": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-134": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-135": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-136": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-137": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-138": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-139": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-140": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-141": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-142": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-143": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-144": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-145": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-146": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-147": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-148": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-149": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-150": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-151": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-152": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-153": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-154": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-155": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-156": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-157": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-158": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-159": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-160": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-161": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-162": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-163": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-164": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-165": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-166": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-167": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-168": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-169": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-170": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-171": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-172": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-173": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-174": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-175": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-176": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-177": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-178": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-179": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-180": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-181": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-182": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-183": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-184": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-185": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-186": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: May · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-187": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Unknown · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-188": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-189": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-190": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-191": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-192": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-193": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-194": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-195": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-196": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-197": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-198": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-199": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-200": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-201": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-202": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-203": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-204": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-205": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-206": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-207": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-208": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-209": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-210": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-211": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-212": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-213": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-214": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-215": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-216": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-217": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-218": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-219": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-220": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-221": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-222": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-223": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-224": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-225": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-226": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-227": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-228": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-229": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-230": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-231": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-232": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-233": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-234": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-235": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-236": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-237": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-238": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-239": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-240": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-241": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-242": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-243": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-244": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-245": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-246": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-247": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-248": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-249": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-250": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-251": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-252": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-253": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-254": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-255": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-256": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-257": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-258": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-259": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-260": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-261": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-262": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-263": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-264": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-265": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-266": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-267": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-268": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-269": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-270": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-271": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-272": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-273": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-274": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-275": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-276": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-277": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-278": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-279": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-280": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-281": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-282": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-283": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-284": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-285": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-286": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-287": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-288": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-289": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-290": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-291": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-292": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-293": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-294": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-295": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-296": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-297": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-298": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-299": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-300": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-301": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-302": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-303": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-304": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-305": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-306": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-307": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-308": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-309": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-310": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-311": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-312": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-313": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-314": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-315": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-316": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-317": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-318": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-319": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-320": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-321": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-322": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-323": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-324": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-325": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-326": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-327": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-328": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-329": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-330": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-331": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-332": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-333": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-334": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-335": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-336": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-337": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-338": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-339": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-340": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-341": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-342": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-343": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-344": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-345": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-346": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-347": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-348": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-349": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-350": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-351": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-352": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-353": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-354": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-355": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-356": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-357": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-358": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-359": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-360": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-361": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-362": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-363": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-364": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-365": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-366": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-367": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-368": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-369": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-370": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-371": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-372": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-373": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-374": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-375": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-376": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-377": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-378": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-379": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-380": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-381": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-382": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-383": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-384": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-385": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-386": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-387": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-388": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-389": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-390": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-391": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-392": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-393": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-394": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-395": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-396": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-397": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-398": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-399": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-400": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-401": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-402": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-403": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-404": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-405": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-406": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-407": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-408": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-409": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-410": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-411": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-412": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-413": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-414": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-415": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Varies by Programme · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-416": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-417": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-418": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-419": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-420": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-421": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-422": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-423": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-424": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: May – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-425": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-426": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-427": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-30) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-428": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-30) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-429": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-430": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-431": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-432": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-433": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-434": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-435": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-436": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-437": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-438": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-439": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-440": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: March 31, 2020) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-441": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-442": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: February – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-443": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-444": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-445": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-446": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (May-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-447": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (May-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-448": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: April 30, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-449": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: May 10, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-450": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-451": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: February – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-452": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Mar–Jun · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-453": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: February – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-454": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-455": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-456": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: December – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-457": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-458": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-459": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-460": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Jan–Apr · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-461": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-462": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-463": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-464": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-465": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-466": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-467": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-468": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-469": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-470": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-471": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-472": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-473": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-474": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: October – December (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-475": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-476": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-477": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-478": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-479": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-480": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: April 1, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-481": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-482": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-483": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-484": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-485": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-486": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-487": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-488": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-489": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: July. 6) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-490": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: July. 6) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-491": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Oct-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-492": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-493": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-494": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-495": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-496": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-497": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-498": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-499": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: January 5, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-500": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Rolling · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-501": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-502": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-503": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-504": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-505": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-506": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-507": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-508": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-509": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-510": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: June 30, 2017) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-511": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-512": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Apr-01) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-513": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-514": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Apr-01) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-515": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Apr-01) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-516": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-517": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-518": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-519": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-520": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-521": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-522": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-523": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-524": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-525": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-526": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-527": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-528": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: May – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-529": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-530": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-531": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Apr-25) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-532": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-533": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-534": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: July – September (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-535": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: July – September (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-536": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-537": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jan-10) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-538": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-539": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-540": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-541": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: January 1, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-542": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: May. 3) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-543": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-544": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-01) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-545": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Rolling · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-546": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: June 30, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-547": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-548": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-549": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-550": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-551": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-552": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: may – April (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-553": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-554": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-555": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-556": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-557": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Mar–Jun · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-558": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-559": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-560": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-561": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-562": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-563": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: January – December (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-564": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: February – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-565": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: February – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-566": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-567": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-568": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-569": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: May – July (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-570": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-571": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-572": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: April 10, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-573": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: April 10, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-574": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-30) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-575": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-31) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-576": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-577": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-578": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-579": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (listed: June 15, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-580": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (listed: June 15, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-581": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-582": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-583": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-584": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-585": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-586": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Mar-31) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-587": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-588": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-589": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-590": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-591": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-592": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-593": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-594": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jan-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-595": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jul-31) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-596": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-597": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-598": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-599": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Jan–Apr · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-600": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-601": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-602": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-603": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: Jun. 30) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-604": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (Mar-31) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-605": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (May-31) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-606": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: Annual cycle (May-31) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-607": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-608": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: May 31, 2018) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-609": {
+    "rules": [],
+    "note": "Competitiveness: High · Cycle: March – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-610": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (May-30) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-611": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-612": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-613": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Apr-20) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-614": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: May 15, 2017) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-615": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (listed: June 15, 2017) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-616": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-617": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – May (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-618": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-619": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-620": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-621": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-622": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: March – June (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-623": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-624": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-625": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Mar–Jun · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-626": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: February – April (annual) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-627": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-628": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-629": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-630": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Jun-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-631": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual cycle (Mar-15) · Confirm exact criteria and dates on the official programme page."
+  },
+  "sch-632": {
+    "rules": [],
+    "note": "Competitiveness: Medium · Cycle: Annual (see program page) · Confirm exact criteria and dates on the official programme page."
   }
 }
