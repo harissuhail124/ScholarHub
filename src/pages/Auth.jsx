@@ -3,19 +3,20 @@ import { Link, useLocation, useNavigate } from "react-router-dom";
 import useAuth from "../context/useAuth";
 import useUserData from "../context/useUserData";
 import { useToast } from "../context/useToast";
-import { validateSignUp, validateLogIn } from "../utils/auth";
+import { DEMO_ACCOUNT, validateSignUp, validateLogIn } from "../utils/auth";
 import "./Auth.css";
 
 const emptyForm = { name: "", email: "", password: "", confirm: "" };
 
 export default function Auth() {
-  const { user, signUp, logIn, logOut } = useAuth();
+  const { user, signUp, logIn, logInDemo, logOut } = useAuth();
   const { saved } = useUserData();
   const { showToast } = useToast();
   const navigate = useNavigate();
   const location = useLocation();
 
-  const from = location.state?.from ?? "/dashboard";
+  const rawFrom = location.state?.from;
+  const from = rawFrom && rawFrom !== "/login" ? rawFrom : "/dashboard";
   const notice = location.state?.message;
 
   const [mode, setMode] = useState("login");
@@ -26,7 +27,11 @@ export default function Auth() {
   const [showPassword, setShowPassword] = useState(false);
 
   const isSignUp = mode === "signup";
-  const update = (key, value) => setForm({ ...form, [key]: value });
+  const update = (key, value) => {
+    setForm((prev) => ({ ...prev, [key]: value }));
+    if (errors[key]) setErrors((prev) => ({ ...prev, [key]: "" }));
+    if (formError) setFormError("");
+  };
 
   const switchMode = (next) => {
     setMode(next);
@@ -55,6 +60,20 @@ export default function Auth() {
       navigate(from, { replace: true });
     } catch (err) {
       setFormError(err.message || "Something went wrong. Please try again.");
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const handleDemoLogin = async () => {
+    setFormError("");
+    setBusy(true);
+    try {
+      await logInDemo();
+      showToast("Signed in with demo student account");
+      navigate(from, { replace: true });
+    } catch (err) {
+      setFormError(err.message || "Could not start demo session.");
     } finally {
       setBusy(false);
     }
@@ -173,6 +192,9 @@ export default function Auth() {
               onChange={(e) => update("password", e.target.value)}
               aria-invalid={Boolean(errors.password)}
             />
+            {isSignUp && !errors.password && (
+              <p className="auth-hint">At least 8 characters, including a letter and a number.</p>
+            )}
             {errors.password && <p className="auth-error">{errors.password}</p>}
           </div>
 
@@ -196,6 +218,17 @@ export default function Auth() {
           <button type="submit" className="btn btn-lg auth-submit" disabled={busy}>
             {busy ? "Please wait..." : isSignUp ? "Create account" : "Log in"}
           </button>
+
+          {!isSignUp && (
+            <button
+              type="button"
+              className="btn btn-outline auth-demo-btn"
+              disabled={busy}
+              onClick={handleDemoLogin}
+            >
+              Try demo student account ({DEMO_ACCOUNT.email})
+            </button>
+          )}
         </form>
 
         <p className="auth-switch">
